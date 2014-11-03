@@ -1,1 +1,1 @@
-Welcome to the colored-console wiki!
+[[Quickstart]]
