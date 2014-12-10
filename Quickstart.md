@@ -1,4 +1,6 @@
 ```c#
+using ColoredConsole;
+// ...
 ColorConsole.WriteLine("Hello ".Yellow(), "world!".Cyan());
 ColorConsole.WriteLine(
     "It's so easy to add some ", "color".Red(), " to your console.");
@@ -13,6 +15,8 @@ ColorConsole.WriteLine(text.Coalesce(ConsoleColor.DarkCyan));
 ![Output](http://i.imgur.com/tmCFFgp.png)
 
 ```c#
+using ColoredConsole;
+// ...
 ColorConsole.WriteLine("Now set ".Yellow().OnBlue(), "the background color too!".Cyan().OnMagenta());
 var text = new[] {"With or without ", "masking".Magenta().OnDarkMagenta(), "."};
 ColorConsole.WriteLine(text.Coalesce(ConsoleColor.DarkYellow));
